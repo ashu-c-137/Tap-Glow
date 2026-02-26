@@ -84,4 +84,4 @@ This project is proprietary and confidential.
 
 ---
 
-*Built with ❤️ for India*
+*Built with ❤️ by Ashutosh*
